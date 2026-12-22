@@ -24,7 +24,7 @@ export const researchPipeline: ResearchPipelineData = {
     {
       title: "Skilldex",
       author: "Sampriti Saha & Pranav Hemanth",
-      target: "EMNLP System Demonstrations",
+      target: "EACL System Demonstrations",
     },
     {
       title: "The 45-Hour Prompt",
@@ -39,9 +39,9 @@ export const researchPipeline: ResearchPipelineData = {
       target: "Arxiv",
     },
     {
-      title: "Skilldex",
+      title: "All Checks Passed",
       author: "Sampriti Saha & Pranav Hemanth",
-      target: "Arxiv",
+      target: "AGENTVERIFY @ ICSE 2027",
     },
   ],
 };
