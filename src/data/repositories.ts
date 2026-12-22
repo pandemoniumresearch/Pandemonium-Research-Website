@@ -2,12 +2,22 @@ import { RepositoryProject } from "@/lib/types";
 
 export const repositories: RepositoryProject[] = [
   {
-    id: "stacked",
-    name: "Stacked",
+    id: "tellmac",
+    name: "TellMac",
     description:
-      "A collaborative task management and outreach tracking application designed for academic and professional networking",
-    liveUrl: "https://stacked-cm.vercel.app",
-    thumbnailUrl: "/thumbnails/stacked.png",
+      "Fast, private voice commands for your Mac. Open apps, arrange windows, and change settings by speaking, all on-device.",
+    repositoryUrl: "https://github.com/Pandemonium-Research/TellMac#download",
+    repositoryFullName: "Pandemonium-Research/TellMac",
+    liveUrl: "https://tellmac.vercel.app",
+    thumbnailUrl: "/thumbnails/tellmac.png",
+  },
+  {
+    id: "ghostcast",
+    name: "ghostcast",
+    description:
+      "Screencasts with nobody at the keyboard. Your agent directs real terminals, editors, and web apps into a finished video.",
+    repositoryUrl: "https://github.com/Pandemonium-Research/ghostcast",
+    repositoryFullName: "Pandemonium-Research/ghostcast",
   },
   {
     id: "skilldex",
@@ -17,7 +27,16 @@ export const repositories: RepositoryProject[] = [
     repositoryUrl: "https://github.com/Pandemonium-Research/Skilldex",
     repositoryFullName: "Pandemonium-Research/Skilldex",
     liveUrl: "https://skilldex-web.vercel.app",
+    thumbnailUrl: "/thumbnails/skilldex.png",
     npmPackage: "skilldex-cli",
+  },
+  {
+    id: "stacked",
+    name: "Stacked",
+    description:
+      "A collaborative task management and outreach tracking application designed for academic and professional networking",
+    liveUrl: "https://stacked-cm.vercel.app",
+    thumbnailUrl: "/thumbnails/stacked.png",
   },
   {
     id: "researchos",
